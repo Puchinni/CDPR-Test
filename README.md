@@ -38,6 +38,8 @@ This is a RESTful API for a digital game store catalogue. It allows visitors to 
 
     The API will be available at `http://localhost:8080`
 
+    For the first start of application default data will be initialized from DataInitializer.java
+
 ### Running Tests
 
 To execute unit tests go to `CDPR-Test\src\test\java\org\example\cdprojectred\service` and run `GameServiceTest`
