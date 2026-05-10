@@ -1,0 +1,30 @@
+###
+POST http://localhost:8080/api/games
+Content-Type: application/json
+
+{
+  "title": "The Witcher 4",
+  "description": "Coming soon",
+  "price": 99.99,
+  "genre": "RPG"
+}
+
+###
+GET http://localhost:8080/api/games
+
+###
+GET http://localhost:8080/api/games?title=witcher
+
+###
+PUT http://localhost:8080/api/games/1
+Content-Type: application/json
+
+{
+  "title": "The Witcher 3: Wild Hunt - Complete Edition",
+  "description": "Updated version with all DLCs",
+  "price": 129.99,
+  "genre": "RPG"
+}
+
+###
+DELETE http://localhost:8080/api/games/1
